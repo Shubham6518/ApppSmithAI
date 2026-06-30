@@ -39,4 +39,6 @@ public class AuthController {
         return ResponseEntity.ok(userService.getProfile(userId));
     }
 
+
+
 }
